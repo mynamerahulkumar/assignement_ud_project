@@ -1,0 +1,42 @@
+# requirements.txt for Finance Research CrewAI System
+
+# Core CrewAI framework with tools
+crewai[tools]==0.86.0
+crewai-tools==0.8.3
+
+# SEC API integration
+sec-api==1.4.5
+
+# Market data and analysis
+yfinance==0.2.38
+pandas==2.1.4
+numpy==1.26.2
+
+# Visualization (optional)
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# LLM and AI integration  
+openai==1.54.3
+langchain-community==0.2.16
+
+# Web scraping and API requests
+requests==2.31.0
+beautifulsoup4==4.12.3
+
+# Configuration and environment
+python-dotenv==1.0.0
+pydantic==2.9.2
+pyyaml==6.0.1
+
+# Data validation and parsing
+validators==0.22.0
+python-dateutil==2.8.2
+
+# Optional: Enhanced web search
+google-search-results==2.4.2
+
+# Development and testing (optional)
+pytest==7.4.3
+black==23.12.1
+flake8==6.1.0
